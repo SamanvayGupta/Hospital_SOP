@@ -1,0 +1,75 @@
+[DEPARTMENT]: Emergency, General Medicine, Surgery, Pediatrics
+
+[SECTION 1] Emergency Chest Pain Protocol
+Patients presenting with chest pain must be immediately routed to the Emergency Department.
+Triage must classify the patient as high priority.
+A 12-lead ECG and cardiac enzyme tests must be conducted within 10 minutes of arrival.
+Oxygen therapy should be initiated if oxygen saturation is below normal.
+Aspirin may be administered if not contraindicated, as per physician order.
+The Cardiology Department is responsible for further evaluation and management.
+In case of suspected myocardial infarction, the patient must be prepared for immediate referral if PCI facilities are unavailable.
+
+[SECTION 2] Stroke Emergency Protocol
+Patients with suspected stroke symptoms such as facial drooping, slurred speech, or limb weakness must be taken directly to the Emergency Department.
+Triage staff must activate the stroke alert protocol.
+A CT scan of the brain must be performed immediately to rule out hemorrhage.
+Blood glucose levels must be checked to exclude hypoglycemia.
+The Neurology Department must be informed without delay.
+Time of symptom onset must be clearly documented in patient records.
+
+[SECTION 3] OPD Fever Management
+Patients presenting with mild fever without emergency symptoms should be routed to the Outpatient Department (OPD).
+Vital signs including temperature, pulse, and blood pressure must be recorded.
+Basic blood tests such as CBC or malaria antigen test may be advised by the physician.
+Patients must be advised adequate hydration and rest.
+The General Medicine Department handles such cases.
+Patients showing warning signs must be referred to Emergency Department.
+
+[SECTION 4] Trauma and Accident Management
+Patients involved in road traffic accidents or physical trauma must be routed to the Emergency Department immediately.
+Primary survey must be conducted following ABC (Airway, Breathing, Circulation) protocol.
+Bleeding must be controlled and cervical spine immobilization ensured if required.
+X-rays or CT scans may be advised depending on injury severity.
+The Surgery Department is responsible for further trauma management.
+Medico-legal documentation must be completed for all trauma cases.
+
+[SECTION 5] Pediatric Emergency Care
+Children presenting with breathing difficulty, seizures, high fever, or dehydration must be routed to Pediatric Emergency.
+Weight and vital signs must be recorded immediately.
+Emergency medications must be administered as per pediatric dosing guidelines.
+Parents or guardians must be informed about the child’s condition.
+The Pediatrics Department is responsible for further treatment and admission decisions.
+
+[SECTION 6] Medication Administration Protocol
+All medications must be administered only after verification of patient identity.
+The Five Rights of medication administration must be strictly followed.
+High-risk medications require double verification by nursing staff.
+Any adverse drug reaction must be documented and reported.
+The Nursing and Pharmacy Departments are jointly responsible for medication safety.
+
+[SECTION 7] Patient Admission Process
+Patients requiring inpatient care must be admitted through the Admission Desk.
+Patient identity must be verified using at least two identifiers.
+Admission forms must be completed and signed by the attending physician.
+Bed allocation must be done as per availability and clinical priority.
+The concerned clinical department assumes responsibility after admission.
+
+[SECTION 8] Discharge and Follow-Up Protocol
+Patients must be discharged only after medical clearance.
+Discharge summary must include diagnosis, treatment given, and medications prescribed.
+Patients must be educated about follow-up visits and warning signs.
+Prescriptions and investigation reports must be handed over at discharge.
+The treating department is responsible for discharge counseling.
+
+[SECTION 9] Infection Control and Hygiene
+Hand hygiene must be practiced before and after patient contact.
+Personal protective equipment must be used as per infection control guidelines.
+Biomedical waste must be segregated according to color-coded bins.
+Isolation protocols must be followed for infectious patients.
+The Infection Control Committee monitors compliance.
+
+[SECTION 10] Referral and Escalation Protocol
+Patients requiring higher-level care must be referred promptly.
+Referral notes must clearly mention patient condition and treatment provided.
+Ambulance services must be coordinated if required.
+The Medical Superintendent must be informed in critical referrals.

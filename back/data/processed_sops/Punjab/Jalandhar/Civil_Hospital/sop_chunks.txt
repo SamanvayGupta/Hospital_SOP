@@ -1,0 +1,15 @@
+SECTION 1: Emergency Chest Pain Protocol
+Patients presenting with chest pain must be immediately routed to the Emergency Department.
+An ECG and cardiac enzyme tests must be conducted within 10 minutes of arrival.
+The Cardiology Department is responsible for further evaluation.
+---
+SECTION 2: Stroke Emergency Protocol
+Patients with suspected stroke symptoms must be taken directly to the Emergency Department.
+A CT scan of the brain must be performed immediately.
+The Neurology Department must be informed without delay.
+---
+SECTION 3: OPD Fever Management
+Patients presenting with mild fever without emergency symptoms should be routed to OPD.
+Basic blood tests may be advised by the physician.
+The General Medicine Department handles such cases.
+---

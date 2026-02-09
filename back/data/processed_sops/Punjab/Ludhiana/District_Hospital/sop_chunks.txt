@@ -1,0 +1,10 @@
+SECTION 1: Emergency Trauma Protocol
+Patients involved in road traffic accidents must be immediately admitted to the Emergency Department.
+Primary trauma assessment and stabilization must be performed on arrival.
+The Trauma Surgery Unit is responsible for further management.
+---
+SECTION 2: OPD Diabetes Management
+Stable diabetic patients without complications should be routed to OPD.
+Blood sugar monitoring and medication review must be conducted.
+The Endocrinology Department handles diabetic follow-up cases.
+---

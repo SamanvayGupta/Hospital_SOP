@@ -1,0 +1,9 @@
+question_id,state,city,hospital,question,triage_category,entry_point,department,grounded_answer,evidence_section
+Q1,Punjab,Jalandhar,Civil_Hospital,What is the procedure for chest pain patients?,Emergency,ER,Cardiology,"Patients presenting with chest pain must be immediately routed to the Emergency Department.",Section 1
+Q2,Punjab,Jalandhar,Civil_Hospital,What tests are required for chest pain patients?,Emergency,ER,Cardiology,"An ECG and cardiac enzyme tests must be conducted within 10 minutes of arrival.",Section 1
+Q3,Punjab,Jalandhar,Civil_Hospital,What is the protocol for suspected stroke patients?,Emergency,ER,Neurology,"Patients with suspected stroke symptoms must be taken directly to the Emergency Department.",Section 2
+Q4,Punjab,Jalandhar,Civil_Hospital,Which test is mandatory for stroke patients?,Emergency,ER,Neurology,"A CT scan of the brain must be performed immediately.",Section 2
+Q5,Punjab,Jalandhar,Civil_Hospital,How should mild fever patients be handled?,Non-Emergency,OPD,General Medicine,"Patients presenting with mild fever without emergency symptoms should be routed to OPD.",Section 3
+Q6,Punjab,Ludhiana,District_Hospital,What is the procedure for road accident patients?,Emergency,ER,Trauma Surgery,"Patients involved in road traffic accidents must be immediately admitted to the Emergency Department.",Section 1
+Q7,Punjab,Ludhiana,District_Hospital,Who handles trauma cases?,Emergency,ER,Trauma Surgery,"The Trauma Surgery Unit is responsible for further management.",Section 1
+Q8,Punjab,Ludhiana,District_Hospital,How are stable diabetic patients managed?,Non-Emergency,OPD,Endocrinology,"Stable diabetic patients without complications should be routed to OPD.",Section 2
